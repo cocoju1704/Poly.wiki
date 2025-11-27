@@ -84,7 +84,7 @@
 
 ### 6. 에이전트
 
-> [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/agent)
+> [에이전트 바로가기](https://github.com/cocoju1704/Poly/wiki/agent)
 
 ---
 
