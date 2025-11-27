@@ -12,9 +12,11 @@
 
 [5. 프론트엔드](#5-프론트엔드)
 
-[6. 에이전트](#6-에이전트)
+[6. 백엔드-DB구축](#6-백엔드-DB구축)
 
-[7. 발표 자료](#7-발표-자료)
+[7. 백엔드-에이전트](#7-백엔드-에이전트)
+
+[8. 발표 자료](#8-발표-자료)
 
 ---
 
@@ -82,13 +84,19 @@
 
 ---
 
-### 6. 에이전트
+### 6. 백엔드-DB구축
+
+> [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/dbsetup)
+
+---
+
+### 7. 백엔드-에이전트
 
 > [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/agent)
 
 ---
 
-### 7. 발표 자료
+### 8. 발표 자료
 
 - [중간 발표](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/midterm_presentation)
 
