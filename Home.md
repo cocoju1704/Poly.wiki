@@ -12,7 +12,7 @@
 
 [5. 프론트엔드](#5-프론트엔드)
 
-[6. 챗봇](#6-챗봇)
+[6. 에이전트](#6-백엔드-챗봇)
 
 [7. 발표 자료](#7-발표-자료)
 
@@ -82,9 +82,9 @@
 
 ---
 
-### 6. 챗봇
+### 6. 에이전트
 
-> [챗봇 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/chatbot)
+> [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/chatbot)
 
 ---
 
