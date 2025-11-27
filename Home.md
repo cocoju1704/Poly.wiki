@@ -20,7 +20,7 @@
 
 ### 1. 프로젝트 개요
 
-> [프로젝트 개요 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/introduction)
+> [프로젝트 개요 바로가기](https://github.com/cocoju1704/Poly/wiki/introduction)
 
 - 기획 배경
 
@@ -34,7 +34,7 @@
 
 ### 2. 기술 스택
 
-> [기술 스택 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/tech_stack)
+> [기술 스택 바로가기](https://github.com/cocoju1704/Poly/wiki/tech_stack)
 
 - AI/ML
 
@@ -50,7 +50,7 @@
 
 ### 3. 크롤링
 
-> [크롤링 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/crawling)
+> [크롤링 바로가기](https://github.com/cocoju1704/Poly/wiki/crawling)
 
 - 크롤링 방식
 
@@ -72,19 +72,19 @@
 
 ### 4. 데이터베이스
 
-> [데이터베이스 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/database)
+> [데이터베이스 바로가기](https://github.com/cocoju1704/Poly/wiki/database)
 
 ---
 
 ### 5. 프론트엔드
 
-> [프론트엔드 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/frontend)
+> [프론트엔드 바로가기](https://github.com/cocoju1704/Poly/wiki/frontend)
 
 ---
 
 ### 6. 에이전트
 
-> [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/chatbot)
+> [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/agent)
 
 ---
 
