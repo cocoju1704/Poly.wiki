@@ -36,24 +36,22 @@
 | 이름 | 설명 | 작용 효과 |
 | --- | --- | --- |
 | **save_info** | 저장할 유저 정보가 존재하는 쿼리인가? | False 시 info_extractor 스킵 |
-| **use_info** | 답변 생성 시 유저 정보가 사용되어야하는 쿼리인가? | False 시 llm_answer_creator에서 
-유저 정보 미사용 |
+| **use_info** | 답변 생성 시 유저 정보가 사용되어야하는 쿼리인가? | False 시 llm_answer_creator에서 유저 정보 미사용 |
 | **use_rag** | 답변 생성 시 정책 RAG가 필요한 쿼리인가? | False 시 policy_retriever 스킵 |
 
-![image.png](attachment:2f50c9b0-bbe3-43e3-9d6b-b3e34a70805d:image.png)
-
-![image.png](attachment:2e6755ad-ad77-4f1a-8aef-41161c8cce9a:image.png)
-
-## Info_Extractor(정부 추출기)
+|<img width="828" height="414" alt="image (6)" src="https://github.com/user-attachments/assets/f6d4ac1e-82e6-49e7-a90b-08fa617db298" />|<img width="825" height="408" alt="image (1)" src="https://github.com/user-attachments/assets/77480d74-91f6-4af8-9ed7-aea0ae73b530" />|
+| --- | --- |
+## Info_Extractor(정보 추출기)
 
 - 유저 쿼리에서 정보를 포함한 부분을 추출 및 제거해 정책 요청만 남긴다.
     - 이유: RAG 입력 쿼리 종류를 “정책 요청” 쿼리로 통일하기 위해서
     - 정책 요청이 “자기 맞춤형 정책 요청”인 경우, 이를 synthetic query로 변환
 - 유저 정보는 각각 종류에 따라 Profile/Collection에 저장
 
-![image.png](attachment:403e38a9-7acd-4f43-9411-051272652871:image.png)
 
-![image.png](attachment:dc11ef59-85d5-4b79-ad82-9c14f5350cdd:image.png)
+|<img width="652" height="397" alt="image (2)" src="https://github.com/user-attachments/assets/ef6681a1-a9f7-4cf8-a67a-59930a716039" />|<img width="840" height="428" alt="image (3)" src="https://github.com/user-attachments/assets/d7db8e9e-9f01-4698-9f56-33b407989970" />|
+| --- | --- |
+
 
 ## User_Context_Node(컨텍스트 조립기)
 
@@ -67,12 +65,9 @@
 | 단계 | 설계 이유 | 사용 데이터 |
 | --- | --- | --- |
 | **지역 기반 하드 필터링** | 자신의 거주구 외 정책은 어차피 대상이 아니기 때문 | profile_region |
-| **Rule-Based 필터링** | profile 정보는 AND 형태로 지원자격에 존재. 
-따라서 조건 검사로 해당하지 않는 정책 제외 | region 외 다른 프로필
-해당 조건 없으면 스킵 |
+| **Rule-Based 필터링** | profile 정보는 AND 형태로 지원자격에 존재. 따라서 조건 검사로 해당하지 않는 정책 제외 | region 외 다른 프로필. 해당 조건 없으면 스킵 |
 | **Vector Search** | 쿼리의 내용이 보통 정책 제목에 나와있음 | 쿼리 vs 정책 제목 임베딩 |
-| **BM25 Re-Ranking** | collection 정보는 or 형태로 지원자격에 존재
-따라서 BM25로 키워드 많이 존재할수록 고평가 | collection |
+| **BM25 Re-Ranking** | collection 정보는 or 형태로 지원자격에 존재. 따라서 BM25로 키워드 많이 존재할수록 고평가 | collection |
 | **Hybrid Score** | 유사도 + BM25로 최종 점수 |  |
 
 ## LLM_Answer_Creator(답변 생성기)
@@ -82,9 +77,8 @@
 
 # 데이터베이스 & 메모리 구조
 
-![image.png](attachment:1d9bbc69-8ef1-48c8-b7cd-cd8bc019c339:image.png)
-
-![image.png](attachment:01fa5b27-7a2b-43a7-b35d-d4b7c78a5243:image.png)
+|<img width="625" height="976" alt="image (4)" src="https://github.com/user-attachments/assets/ba124afd-73a6-4070-849e-6731de81f55b" />|<img width="320" height="691" alt="image (5)" src="https://github.com/user-attachments/assets/bbcec713-965a-42ee-9465-16d0ab3b18ba" />|
+| --- | --- |
 
 ## 데이터베이스
 
