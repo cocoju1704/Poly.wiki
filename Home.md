@@ -6,17 +6,15 @@
 
 [2. 기술 스택](#2-기술-스택)
 
-[3. 크롤링](#3-크롤링)
+[3. 프론트엔드](#3-프론트엔드)
 
-[4. 데이터베이스](#4-데이터베이스)
+[4. 크롤링](#4-크롤링)
 
-[5. 프론트엔드](#5-프론트엔드)
+[5. 데이터베이스](#5-데이터베이스)
 
-[6. 백엔드-DB구축](#6-백엔드-DB구축)
+[6. 에이전트](#6-에이전트)
 
-[7. 백엔드-에이전트](#7-백엔드-에이전트)
-
-[8. 발표 자료](#8-발표-자료)
+[7. 발표 자료](#7-발표-자료)
 
 ---
 
@@ -50,7 +48,13 @@
 
 ---
 
-### 3. 크롤링
+### 3. 프론트엔드
+
+> [프론트엔드 바로가기](https://github.com/cocoju1704/Poly/wiki/frontend)
+
+---
+
+### 4. 크롤링
 
 > [크롤링 바로가기](https://github.com/cocoju1704/Poly/wiki/crawling)
 
@@ -72,31 +76,19 @@
 
 ---
 
-### 4. 데이터베이스
+### 5. 데이터베이스
 
 > [데이터베이스 바로가기](https://github.com/cocoju1704/Poly/wiki/database)
 
 ---
 
-### 5. 프론트엔드
-
-> [프론트엔드 바로가기](https://github.com/cocoju1704/Poly/wiki/frontend)
-
----
-
-### 6. 백엔드-DB구축
-
-> [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/dbsetup)
-
----
-
-### 7. 백엔드-에이전트
+### 6. 에이전트
 
 > [에이전트 바로가기](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/agent)
 
 ---
 
-### 8. 발표 자료
+### 7. 발표 자료
 
 - [중간 발표](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/midterm_presentation)
 
