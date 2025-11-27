@@ -90,6 +90,7 @@
 
 ### 7. 발표 자료
 
-- [중간 발표](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/midterm_presentation)
+- [중간 발표](https://docs.google.com/presentation/d/1ecP2WGt0q7VRvLZ1_PkpdWv6tZVPAGdbbpEtF0vDzsI/edit?usp=sharing)
 
-- [최종 발표](http://dev.wyhil.com:43000/SG-OHA-2025-TEAM-02/HealthInformer/wiki/final_presentation)
+
+- [최종 발표](https://docs.google.com/presentation/d/1CiGC4zSbid9xZWkLLsh-RXzfOxb2wLXlm2vdp_AdE3k/edit?usp=sharing)
